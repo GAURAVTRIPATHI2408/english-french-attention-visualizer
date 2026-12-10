@@ -1,0 +1,6 @@
+streamlit
+torch
+huggingface_hub
+matplotlib
+seaborn
+numpy
